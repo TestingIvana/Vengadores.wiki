@@ -7,3 +7,5 @@ Aquí vemos que esta utilizando pesas ya que necesita estar fuerte para el rodaj
 
 
 [Ver la instalación ](Instalación)
+
+[Volver al inicio](Home)
