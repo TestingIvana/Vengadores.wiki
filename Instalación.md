@@ -6,7 +6,7 @@
 
 Finalizar `comando sudo apt`
 
-[¿Cómo se mantienen en forma los vengadores?](Mantenimineto)
+[Como se mantienen en forma los vengadores ](Mantenimiento)
 
 [Volver al inicio](Home)
 
