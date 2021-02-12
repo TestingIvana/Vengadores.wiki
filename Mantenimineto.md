@@ -1,6 +1,0 @@
-## Aquí vemos que un ejercicio que esta haciendo en su rutina para estar en forma
-
-![Vengadores Ejercicio](https://www.cabroworld.com/wp-content/uploads/2019/05/Screenshot-at-May-08-10-42-22.jpg)
-
-
-[Ver la instalación ](Instalación)
