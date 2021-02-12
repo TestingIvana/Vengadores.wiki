@@ -6,6 +6,6 @@ Aquí vemos que esta utilizando pesas ya que necesita estar fuerte para el rodaj
 ![Vengadores Ejercicio](https://www.cabroworld.com/wp-content/uploads/2019/05/Screenshot-at-May-08-10-42-22.jpg)
 
 
-[Ver la instalación ](Instalación)
+[Pasos para la instalación](Instalación)
 
 [Volver al inicio](Home)
